@@ -1,11 +1,13 @@
+
 {
   "1": { "nome": "Bulbasaur", "tipos": ["planta","venenoso"], "descricao": "Um Pokémon do tipo Planta/Veneno." },
   "2": { "nome": "Ivysaur", "tipos": ["planta","venenoso"], "descricao": "..." },
   "3": { "nome": "Venusaur", "tipos": ["planta","venenoso"],  "descricoes": {
-    "red": "Texto que você escreveu para o Red...",
-    "yellow": "Texto que você escreveu para o Yellow...",
-    "Green": "Texto que você escreveu para o Green...",
-    "gold": "Texto que você escreveu para o Gold...",
-    "ruby": "Texto que você escreveu para o Ruby..."
+    "red": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "yellow": "A flor em suas costas captura luz solar. Então a luz solar é absorvida e usada como energia.",
+    "gold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "silver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão.",
+    "crystal": "Enquanto se aquece e absorve a luz solar, as pétalas de suas flores liberam uma fragância suave.",
+    "ruby": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas"
   }, "diferenca_genero": true }
 }

@@ -2,6 +2,8 @@ const JOGOS = {
   red:  { nome: "Pokémon Red/Blue",  icone: "../img_jogos/redblue.png" },
   yellow:  { nome: "Pokémon Red/Blue",  icone: "../img_jogos/yellow.png" },
   gold: { nome: "Pokémon Gold", icone: "../img_jogos/gold.png" },
+  silver: { nome: "Pokémon Silver", icone: "../img_jogos/silver.png" },
+  crystal: { nome: "Pokémon Crystal", icone: "../img_jogos/crystal.png" },
   ruby: { nome: "Pokémon Ruby", icone: "../img_jogos/ruby.png" }
 };
 
