@@ -11,8 +11,16 @@
     "gold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
     "silver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão.",
     "crystal": "Enquanto se aquece e absorve a luz solar, as pétalas de suas flores liberam uma fragância suave.",
-    "ruby": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas"
-      }
+    "ruby": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas",
+  "firered": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",   
+"leafgreen": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",  
+"emerald": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",  
+"diamond": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+"heartgold": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+"soulsilver": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+"black": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+"white": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+}
   },
   "mega": {
       "nome": "Mega Venusaur",
