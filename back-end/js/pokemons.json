@@ -1,5 +1,11 @@
 {
   "1": { "nome": "Bulbasaur", "tipos": ["planta","venenoso"], "descricao": "Um Pokémon do tipo Planta/Veneno." },
   "2": { "nome": "Ivysaur", "tipos": ["planta","venenoso"], "descricao": "..." },
-  "3": { "nome": "Venusaur", "tipos": ["planta","venenoso"], "descricao": "A planta desabroxa quando está absorvendo energia solar. Se mantém em movimento para procurar energia", "diferenca_genero": true }
+  "3": { "nome": "Venusaur", "tipos": ["planta","venenoso"],  "descricoes": {
+    "red": "Texto que você escreveu para o Red...",
+    "yellow": "Texto que você escreveu para o Yellow...",
+    "Green": "Texto que você escreveu para o Green...",
+    "gold": "Texto que você escreveu para o Gold...",
+    "ruby": "Texto que você escreveu para o Ruby..."
+  }, "diferenca_genero": true }
 }
