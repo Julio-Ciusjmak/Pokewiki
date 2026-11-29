@@ -1,0 +1,4 @@
+{
+  "1": { "nome": "Bulbasaur", "tipo": "Planta/Veneno", "descricao": "Um Pokémon do tipo Planta/Veneno." },
+  "2": { "nome": "Ivysaur", "tipo": "Planta/Veneno", "descricao": "Evolução de Bulbasaur." }
+}

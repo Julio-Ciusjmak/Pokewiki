@@ -37,6 +37,11 @@ main{
   font-size: 24px;
 }
 
+.card p{
+    font-size: 24px;
+    margin: 0;
+}
+
 .lista-cards {
   display: flex;
   flex-wrap: wrap;

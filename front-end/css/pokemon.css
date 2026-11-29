@@ -23,6 +23,22 @@ main .shiny {
   
 }
 
+.shiny-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.shiny-btn img {
+  width: 100%;
+  display: block;
+}
+
 main h1{
     font-size: 30px;
     text-align: center;
