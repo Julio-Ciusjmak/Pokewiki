@@ -1,34 +1,75 @@
 const id = new URLSearchParams(location.search).get("id") || 1;
 const img = document.getElementById("img-pokemon");
-const btn = document.getElementById("btn-shiny");
+const btnShiny = document.getElementById("btn-shiny");
+const btnMacho = document.getElementById("btn-macho");
+const btnFemea = document.getElementById("btn-femea");
+
 let shiny = false;
+let genero = "macho";
 
-const normal = `../img_pkm/${id}.png`;
-const shinyImg = `../img_pkm/${id}_shiny.png`;
-img.src = normal;
+function atualizarImagem() {
+  let arquivo = String(id);
+  if (genero === "femea") arquivo += "_f";
+  if (shiny) arquivo += "_shiny";
 
-btn.addEventListener("click", () => {
+  img.src = `../img_pkm/${arquivo}.png`;
+
+  btnMacho.classList.toggle("ativo", genero === "macho");
+  btnFemea.classList.toggle("ativo", genero === "femea");
+  btnShiny.classList.toggle("ativo", shiny);
+}
+
+btnShiny.addEventListener("click", () => {
   shiny = !shiny;
-  img.src = shiny ? shinyImg : normal;
+  atualizarImagem();
+});
+
+btnMacho.addEventListener("click", () => {
+  genero = "macho";
+  atualizarImagem();
+});
+
+btnFemea.addEventListener("click", () => {
+  genero = "femea";
+  atualizarImagem();
+});
+
+// se a imagem da fêmea não existir, volta para a do macho
+img.addEventListener("error", () => {
+  if (genero === "femea") {
+    genero = "macho";
+    atualizarImagem();
+  }
 });
 
 async function carregarPokemon() {
   try {
     const resposta = await fetch("../../back-end/js/pokemons.json");
-    console.log("status:", resposta.status);
-
     const lista = await resposta.json();
-    console.log("lista:", lista, "id:", id);
-
     const pokemon = lista[id];
-    const elNome = document.getElementById("nome");
-    console.log("elemento nome:", elNome);
 
-    elNome.textContent = pokemon ? `#${String(id).padStart(3, "0")} ${pokemon.nome}` : "Pokémon não encontrado";
+    if (!pokemon) {
+      document.getElementById("nome").textContent = "Pokémon não encontrado";
+      return;
+    }
+
+    const numero = String(id).padStart(3, "0");
+    document.getElementById("nome").textContent = `#${numero} ${pokemon.nome}`;
+
+    const tipos = document.getElementById("tipos");
+    if (tipos) tipos.textContent = `Tipo: ${pokemon.tipo}`;
+
+    const descricao = document.getElementById("descricao");
+    if (descricao) descricao.textContent = pokemon.descricao;
+
+    // só mostra os botões de gênero se houver diferença visual
+    if (!pokemon.diferenca_genero) {
+      document.querySelector(".generos").style.display = "none";
+    }
   } catch (erro) {
     console.error("Erro:", erro);
-    document.getElementById("nome").textContent = "Erro: " + erro.message;
   }
 }
 
+atualizarImagem();
 carregarPokemon();

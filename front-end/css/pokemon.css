@@ -2,14 +2,24 @@ main img{
      display: block;
 }
 
+
 .imagem-pokemon {
-  position: relative;   
-  width: 400px;        
-  margin: 0 auto;       /* centraliza o conjunto */
+  width: 100%;
+  height: 100%;
 }
 
 main .pokemon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;    /* encaixa sem distorcer */
+  display: block;
+}
+
+.pokemon-box {
+  position: relative;
   width: 400px;
+  height: 400px;          /* altura fixa */
+  margin: 0 auto;
 }
 
 main .shiny {
@@ -24,14 +34,14 @@ main .shiny {
 }
 
 .shiny-btn {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 60px;
+  position: static;   /* importante: tira o absolute antigo */
+  width: 50px;
   background: none;
   border: none;
   padding: 0;
   cursor: pointer;
+  border: 3px, solid, black;
+  border-radius: 15px;
 }
 
 .shiny-btn img {
@@ -46,4 +56,42 @@ main h1{
 
 main p{
     font-size: 30px;
+}
+.controles {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.generos {
+  display: flex;
+  gap: 6px;
+  margin: 0;      /* apague width, margin auto e justify-content antigos */
+}
+
+.btn-genero {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;      /* corta a imagem nos cantos arredondados */
+  cursor: pointer;
+}
+
+.btn-genero img {
+  display: block;
+  width: 60px;           /* antes era 100px */
+  height: 60px;
+  border-radius: 8px;
+}
+
+.btn-genero.ativo {
+  border-color: #000;
+}
+.shiny-btn.ativo {
+  filter: drop-shadow(0 0 6px gold);
 }
