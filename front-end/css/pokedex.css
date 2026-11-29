@@ -70,3 +70,8 @@ main{
   cursor: wait;
 }
 
+.card .numero {
+  display: block;
+  font-size: 24px;
+  color: gray;
+}

@@ -60,5 +60,7 @@
            }
       }
     }
-  }
+  },
+  "4": { "nome": "Charmander", "tipos": ["fogo"], "descricao": "..." },
+  "5": { "nome": "Charmeleon", "tipos": ["fogo"], "descricao": "..." }
 }

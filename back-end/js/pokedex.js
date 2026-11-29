@@ -30,6 +30,7 @@ function mostrarMais() {
     html += `
       <a href="pokemon.html?id=${p.id}" class="card">
         <img loading="lazy" src="../img_pkm/${p.id}.png" alt="${p.nome}">
+         <span class="numero">#${String(p.id).padStart(3, "0")}</span>
         <p>${p.nome}</p>
       </a>`;
   });

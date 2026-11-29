@@ -1,4 +1,18 @@
-const id = new URLSearchParams(location.search).get("id") || 1;
+const TOTAL_POKEMON = 1025; // ajuste para o seu último id
+
+const id = parseInt(new URLSearchParams(location.search).get("id")) || 1;
+
+const idAnterior = id === 1 ? TOTAL_POKEMON : id - 1;
+const idProximo  = id === TOTAL_POKEMON ? 1 : id + 1;
+
+document.getElementById("btn-anterior").addEventListener("click", () => {
+  window.location.href = `pokemon.html?id=${idAnterior}`;
+});
+
+document.getElementById("btn-proximo").addEventListener("click", () => {
+  window.location.href = `pokemon.html?id=${idProximo}`;
+});
+
 
 // ===== COLE AQUI os seus NOMES_TIPOS e JOGOS =====
 const JOGOS = {
@@ -66,7 +80,7 @@ const img = document.getElementById("img-pokemon");
 const btnShiny = document.getElementById("btn-shiny");
 const btnMacho = document.getElementById("btn-macho");
 const btnFemea = document.getElementById("btn-femea");
-const nomeEl = document.getElementById("nome");
+const nomeEl = document.getElementById("titulo");
 const tiposEl = document.getElementById("tipos");
 const descricaoEl = document.getElementById("descricao");
 const btnJogo = document.getElementById("btn-jogo");
