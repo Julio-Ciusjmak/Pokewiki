@@ -48,3 +48,24 @@ main{
   gap: 20px;
   padding: 20px;
 }
+
+.btn-mais {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+  border: 2px solid #000;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-mais:hover {
+  transform: scale(1.05);
+}
+
+.btn-mais:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
