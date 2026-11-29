@@ -95,3 +95,24 @@ main p{
 .shiny-btn.ativo {
   filter: drop-shadow(0 0 6px gold);
 }
+
+.lista-tipos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.tipo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tipo img {
+  width: 40px;
+  height: 40px;
+}
+
+.tipo span {
+  font-size: 24px;
+}

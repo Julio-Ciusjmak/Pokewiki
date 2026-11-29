@@ -1,3 +1,24 @@
+const NOMES_TIPOS = {
+  normal: "Normal",
+  fogo: "Fogo",
+  agua: "Água",
+  eletrico: "Elétrico",
+  planta: "Planta",
+  gelo: "Gelo",
+  lutador: "Lutador",
+  venenoso: "Venenoso",
+  terrestre: "Terrestre",
+  voador: "Voador",
+  psiquico: "Psíquico",
+  inseto: "Inseto",
+  pedra: "Pedra",
+  fantasma: "Fantasma",
+  dragao: "Dragão",
+  sombrio: "Sombrio",
+  aco: "Aço",
+  fada: "Fada"
+};
+
 const id = new URLSearchParams(location.search).get("id") || 1;
 const img = document.getElementById("img-pokemon");
 const btnShiny = document.getElementById("btn-shiny");
@@ -57,7 +78,12 @@ async function carregarPokemon() {
     document.getElementById("nome").textContent = `#${numero} ${pokemon.nome}`;
 
     const tipos = document.getElementById("tipos");
-    if (tipos) tipos.textContent = `Tipo: ${pokemon.tipo}`;
+tipos.innerHTML = pokemon.tipos.map(tipo => `
+  <div class="tipo">
+    <img src="../img_tipo/${tipo}.png" alt="${NOMES_TIPOS[tipo] || tipo}">
+    <span>${NOMES_TIPOS[tipo] || tipo}</span>
+  </div>
+`).join("");
 
     const descricao = document.getElementById("descricao");
     if (descricao) descricao.textContent = pokemon.descricao;
