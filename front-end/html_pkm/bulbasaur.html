@@ -5,6 +5,7 @@
         <title>Pokewiki</title>
          <link rel="stylesheet" href="../css/cabecalho.css">
          <link rel="stylesheet" href="../css/pokemon.css">
+         <script src="../js/pokemon.js"></script>
     </head>
     <body>
        <header>
@@ -14,8 +15,15 @@
 
        <main>
         <h1>#001 Bulbasaur</h1>
-      <img src="../img_pkm/bulbasaur.png" alt="Bulbasaur" class="pokemon"> 
+        <div class="imagem-pokemon">
+      <img src="../img_pkm/bulbasaur.png" alt="Bulbasaur" class="pokemon"
+      data-normal="../img_pkm/bulbasaur.png"
+       data-shiny="../img_pkm/bulbasaurShiny.png"
+      >
+      <button id="btn-shiny" class="shiny-btn"></button>
       <img src="../img/shiny_icon.png" alt="Ver shiny" class="shiny">
+       </button>
+      </div>
        </main>
 
        <root>
