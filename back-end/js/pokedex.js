@@ -1,55 +1,54 @@
 const POR_PAGINA = 25;
-const TOTAL = 1025;
 
 const lista = document.getElementById("lista");
 const btnMais = document.getElementById("btn-mais");
-let offset = 0;
-let carregando = false;
+let pokemons = [];
+let mostrados = 0;
 
-async function carregar() {
-  if (carregando) return;
-  carregando = true;
-  btnMais.disabled = true;
-  btnMais.textContent = "Carregando...";
-
+async function iniciar() {
   try {
-    // não passa de 1025 no último lote
-    const limite = Math.min(POR_PAGINA, TOTAL - offset);
-    const resposta = await fetch(
-      `https://pokeapi.co/api/v2/pokemon?limit=${limite}&offset=${offset}`
-    );
+    const resposta = await fetch("../../back-end/js/pokemons.json");
     const dados = await resposta.json();
 
-    let html = "";
-    dados.results.forEach((p, i) => {
-      const id = offset + i + 1;
-      const nome = p.name[0].toUpperCase() + p.name.slice(1);
+    // transforma { "1": {...}, "2": {...} } em lista ordenada por id
+    pokemons = Object.entries(dados)
+      .map(([id, p]) => ({ id: Number(id), nome: p.nome }))
+      .sort((a, b) => a.id - b.id);
 
-      html += `
-        <a href="pokemon.html?id=${id}" class="card">
-          <img loading="lazy"
-               src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png"
-               alt="${nome}">
-          <p>${nome}</p>
-        </a>`;
-    });
-
-    lista.insertAdjacentHTML("beforeend", html);
-    offset += limite;
-
-    if (offset >= TOTAL) {
-      btnMais.style.display = "none"; // acabou a lista
-    } else {
-      btnMais.textContent = "Carregar mais";
-    }
+    mostrarMais();
   } catch (erro) {
     console.error("Erro:", erro);
-    btnMais.textContent = "Erro, tentar de novo";
-  } finally {
-    carregando = false;
-    btnMais.disabled = false;
+    lista.textContent = "Não foi possível carregar os Pokémon.";
   }
 }
 
-btnMais.addEventListener("click", carregar);
-carregar(); // primeiro lote ao abrir a página
+function mostrarMais() {
+  const lote = pokemons.slice(mostrados, mostrados + POR_PAGINA);
+
+  let html = "";
+  lote.forEach(p => {
+    html += `
+      <a href="pokemon.html?id=${p.id}" class="card">
+        <img loading="lazy" src="../img_pkm/${p.id}.png" alt="${p.nome}">
+        <p>${p.nome}</p>
+      </a>`;
+  });
+
+  lista.insertAdjacentHTML("beforeend", html);
+  mostrados += lote.length;
+
+  // esconde o botão quando não há mais Pokémon
+  btnMais.style.display = mostrados >= pokemons.length ? "none" : "block";
+}
+
+btnMais.addEventListener("click", mostrarMais);
+
+document.getElementById("busca").addEventListener("input", (e) => {
+  const termo = e.target.value.toLowerCase();
+  document.querySelectorAll(".card").forEach(card => {
+    const nome = card.querySelector("p").textContent.toLowerCase();
+    card.style.display = nome.includes(termo) ? "" : "none";
+  });
+});
+
+iniciar();
