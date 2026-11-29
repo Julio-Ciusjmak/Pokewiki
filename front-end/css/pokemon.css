@@ -1,0 +1,21 @@
+main img{
+     display: block;
+  margin: 0 auto;
+}
+
+main .pokemon {
+  width: 400px;
+}
+
+main .shiny {
+  width: 100px; 
+}
+
+main h1{
+    font-size: 30px;
+    text-align: center;
+}
+
+main p{
+    font-size: 30px;
+}
