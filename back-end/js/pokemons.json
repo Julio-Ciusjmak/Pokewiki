@@ -61,6 +61,73 @@
       }
     }
   },
-  "4": { "nome": "Charmander", "tipos": ["fogo"], "descricao": "..." },
-  "5": { "nome": "Charmeleon", "tipos": ["fogo"], "descricao": "..." }
+  "4": { "nome": "Charmander", "tipos": ["fogo"], "descricoes": "..." },
+  "5": { "nome": "Charmeleon", "tipos": ["fogo"], "descricoes": "..." },
+  
+  "6": { "nome": "Charizard", 
+  "formas":{
+    "normal":{"nome": "Charizard",
+    "tipos": ["fogo", "voador"], "descricoes":{ "red": "..." }
+  },"mega_x": {
+      "nome": "Mega Charizard X",
+      "arquivo": "6_mega_x",
+      "tipos": ["fogo", "dragao"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  
+      }
+    },"mega_y": {
+      "nome": "Mega Charizard Y",
+      "arquivo": "6_mega_y",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+},"gigamax": {
+      "nome": "Charizard Gigamax",
+      "arquivo": "6_gmax",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "sword": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "shield": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
 }
+}
+  },
+  "7": { "nome": "Squirtle", "tipos": ["agua"], "descricoes": "..." },
+  "8": { "nome": "Wartortle", "tipos": ["agua"], "descricoes": "..." },
+
+  "9": { "nome": "Blastoise", 
+  "formas":{
+    "normal":{"nome": "Blastoise",
+    "tipos": ["agua"], "descricoes":{ "red": "..." }
+  },"mega": {
+      "nome": "Mega Blastoise",
+      "arquivo": "9_mega",
+      "tipos": ["agua"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+},"gigamax": {
+      "nome": "Blastoise Gigamax",
+      "arquivo": "9_gmax",
+      "tipos": ["agua"],
+      "descricoes": {
+        "sword": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "shield": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+}
+
+}
+}
+}
+  

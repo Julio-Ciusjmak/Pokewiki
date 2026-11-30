@@ -205,6 +205,9 @@ img.addEventListener("error", () => {
   if (genero === "femea") {
     genero = "macho";
     atualizarImagem();
+  }else if (shiny) {
+    shiny = false;
+    atualizarImagem();
   }
 });
 
