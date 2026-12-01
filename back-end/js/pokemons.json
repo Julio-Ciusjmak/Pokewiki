@@ -1,0 +1,133 @@
+
+{
+  "1": { "nome": "Bulbasaur", "tipos": ["planta","venenoso"], "descricao": "Um Pokémon do tipo Planta/Veneno." },
+  "2": { "nome": "Ivysaur", "tipos": ["planta","venenoso"], "descricao": "..." },
+  "3": { "nome": "Venusaur",
+    "formas": {
+    "normal": {
+      "nome": "Venusaur", "tipos": ["planta","venenoso"], "diferenca_genero": true,  "descricoes": {
+    "red": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "yellow": "A flor em suas costas captura luz solar. Então a luz solar é absorvida e usada como energia.",
+    "gold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "silver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão.",
+    "crystal": "Enquanto se aquece e absorve a luz solar, as pétalas de suas flores liberam uma fragância suave.",
+    "ruby": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "sapphire": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "firered": "Um aroma encantador emana de sua flor. A fragrância acalma aqueles que estão em batalha.",   
+    "leafgreen": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",  
+    "emerald": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",  
+    "diamond": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "pearl": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "platinum": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon..",
+    "heartgold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "soulsilver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão",
+    "black": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "white": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "black2": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "white2": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "x": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "y": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "letsgo": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "sword": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "shield": "Um aroma encantador emana de sua flor. A fragrância acalma aqueles que estão em batalha.",
+    "bd": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "sp": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "scarlet": "Enquanto se banha no Sol, pode converter a luz em energia. Como resultado, é mais poderoso no verão",
+    "violet": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "legendsza": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon."
+}
+  },
+  "mega": {
+      "nome": "Mega Venusaur",
+      "arquivo": "3_mega",
+      "tipos": ["planta", "venenoso"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+      }
+    },
+    "gigamax": {
+      "nome": "Venusaur Gigamax",
+      "arquivo": "3_gmax",
+      "tipos": ["planta", "venenoso"],
+      "descricoes": {
+        "sword": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+        "shield": "Um aroma encantador emana de sua flor. A fragrância acalma aqueles que estão em batalha."
+           }
+      }
+    }
+  },
+  "4": { "nome": "Charmander", "tipos": ["fogo"], "descricoes": "..." },
+  "5": { "nome": "Charmeleon", "tipos": ["fogo"], "descricoes": "..." },
+  
+  "6": { "nome": "Charizard", 
+  "formas":{
+    "normal":{"nome": "Charizard",
+    "tipos": ["fogo", "voador"], "descricoes":{ "red": "..." }
+  },"mega_x": {
+      "nome": "Mega Charizard X",
+      "arquivo": "6_mega_x",
+      "tipos": ["fogo", "dragao"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  
+      }
+    },"mega_y": {
+      "nome": "Mega Charizard Y",
+      "arquivo": "6_mega_y",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+},"gigamax": {
+      "nome": "Charizard Gigamax",
+      "arquivo": "6_gmax",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "sword": "Em batalha, este Pokémon balança duas grossas vinhas. Se essas vinhas atingissem um prédio de 10 andares, poderia fácilmente derrubá-lo.",
+        "shield": "Grandes quantidades de pólen explodem com a força de uma erupção de vulcão. Respirar muito deste pólen pode causar desmaio."
+  }
+}
+}
+  },
+  "7": { "nome": "Squirtle", "tipos": ["agua"], "descricoes": "..." },
+  "8": { "nome": "Wartortle", "tipos": ["agua"], "descricoes": "..." },
+
+  "9": { "nome": "Blastoise", 
+  "formas":{
+    "normal":{"nome": "Blastoise",
+    "tipos": ["agua"], "descricoes":{ "red": "..." }
+  },"mega": {
+      "nome": "Mega Blastoise",
+      "arquivo": "9_mega",
+      "tipos": ["agua"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+},"gigamax": {
+      "nome": "Blastoise Gigamax",
+      "arquivo": "9_gmax",
+      "tipos": ["agua"],
+      "descricoes": {
+        "sword": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "shield": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+}
+
+}
+}
+}
+  

@@ -1,0 +1,77 @@
+main{
+    border: 2px, solid, black;
+    width: 100%;
+    height: 100%;
+    font-size: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 200px;
+  height: 200px;
+
+  border: 2px solid #000;
+  border-radius: 12px;
+  background-color: #fff;
+
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100px;
+  height: auto;
+}
+
+.card span {
+  font-size: 24px;
+}
+
+.card p{
+    font-size: 24px;
+    margin: 0;
+}
+
+.lista-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.btn-mais {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 30px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+  border: 2px solid #000;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-mais:hover {
+  transform: scale(1.05);
+}
+
+.btn-mais:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.card .numero {
+  display: block;
+  font-size: 24px;
+  color: gray;
+}
