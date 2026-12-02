@@ -267,18 +267,48 @@ text-align: justify;
   vertical-align: middle;
 }
 #sobre {
-  max-width: 600px;
-  margin: 20px auto 0;
-  padding: 15px;
+  grid-column: 1 / -1;      /* ocupa as 3 colunas da grade */
+  width: 100%;
+  max-width: 1000px;        /* limite para o texto não ficar largo demais */
+  margin: 10px auto 0;      /* centraliza a caixa */
+  padding: 20px;
   box-sizing: border-box;
   font-size: 22px;
+  line-height: 1.5;
   text-align: justify;
   hyphens: auto;
   border: 2px solid #000;
   border-radius: 10px;
-  background-color: #fdcf02;
+  background-color: #ffdd03;
 }
 
 footer {
   position: static;       /* sem fixed ou absolute */
+}
+
+.coluna-info {
+  align-self: center;     /* centraliza na vertical, ao lado do Pokémon */
+  justify-self: center;   /* centraliza na horizontal dentro da coluna */
+  width: 100%;
+  max-width: 320px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.dados {
+  padding: 10px 15px;
+  border: 2px solid #000;
+  border-radius: 10px;
+}
+
+.movimentos {
+  grid-column: 1 / -1;    /* ocupa as 3 colunas da grade */
+  width: 100%;
+  max-width: 1000px;
+  margin: 10px auto 0;
+  overflow-x: auto;       /* a tabela rola de lado em telas estreitas */
+}
+
+.movimentos h2 {
+  text-align: center;
 }
