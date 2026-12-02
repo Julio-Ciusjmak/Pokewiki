@@ -312,3 +312,34 @@ footer {
 .movimentos h2 {
   text-align: center;
 }
+
+.movimentos h3 {
+  margin: 25px 0 8px;
+}
+
+.movimentos table {
+  margin-bottom: 10px;
+}
+.abas {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.aba {
+  padding: 6px 14px;
+  font-size: 18px;
+  background: white;
+  border: 2px solid #000;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.aba.ativo {
+  background: red;
+  color: white;
+}
+
+.movimentos [hidden] {
+  display: none;
+}

@@ -1,4 +1,57 @@
 {
+    "10-volt-thunderbolt":{"nome": "10.000.000 Volt Thunderbolt ", "tipo": "eletrico", "categoria": "Especial",
+    "poder": 195, "precisao": null, "pp": 1},
+    
+    "absorb": {
+    "nome": "Absorb", "tipo": "planta", "categoria": "Especial",
+    "poder": 20, "precisao": 100, "pp": 25
+  },
+
+  "accelerock": {
+    "nome": "Accelerock", "tipo": "pedra", "categoria": "Físico",
+    "poder": 40, "precisao": 100, "pp": 20
+  },
+
+  "acid": {
+    "nome": "Acid", "tipo": "venenoso", "categoria": "Especial",
+    "poder": 40, "precisao": 100, "pp": 30
+  },
+
+  "acid-armor": {
+    "nome": "Acid Armor", "tipo": "venenoso", "categoria": "Status",
+    "poder": null, "precisao": null, "pp": 20
+  },
+
+    "acid-downpour": {
+    "nome": "Acid Downpour", "tipo": "venenoso", "categoria": null,
+    "poder": null, "precisao": null, "pp": 1
+  },
+
+  "acid-spray": {
+    "nome": "Acid Spray", "tipo": "venenoso", "categoria": "Especial",
+    "poder": 40, "precisao": 100, "pp": 20
+  },
+
+    "acrobatics": {
+    "nome": "Acrobatics", "tipo": "voador", "categoria": "Físico",
+    "poder": 55, "precisao": 100, "pp": 15
+  },
+
+    "acupressure": {
+    "nome": "Acupressure", "tipo": "normal", "categoria": "Status",
+    "poder": null, "precisao": null, "pp": 30
+  },
+
+    "aerial-ace": {
+    "nome": "Aerial Ace", "tipo": "voador", "categoria": "Físico",
+    "poder": 60, "precisao": null, "pp": 20
+  },
+
+"aeroblast": {
+    "nome": "Aeroblast", "tipo": "voador", "categoria": "Especial",
+    "poder": 100, "precisao": 95, "pp": 5
+  },
+
   "tackle": {
     "nome": "Tackle", "tipo": "normal", "categoria": "Físico",
     "poder": 40, "precisao": 100, "pp": 35
@@ -10,5 +63,12 @@
   "leech-seed": {
     "nome": "Leech Seed", "tipo": "planta", "categoria": "Status",
     "poder": null, "precisao": 90, "pp": 10
+  },
+   "petal-dance": {
+    "nome": "Petal Dance", "tipo": "planta", "categoria": "Especial",
+    "poder": 120, "precisao": 100, "pp": 10
+  },
+  "petal-blizzard":{
+    "nome": "Petal Blizzard", "tipo": "planta", "categoria": "Físico", "poder": 90, "precisao": 100, "pp": 15 
   }
 }

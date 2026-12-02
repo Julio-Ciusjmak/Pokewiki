@@ -34,45 +34,88 @@ function mostrarInfo(forma) {
   sobre.style.display = forma.sobre ? "" : "none";
 }
 
+const TABELAS_MOVIMENTOS = [
+  { chave: "nivel",    titulo: "Por nível",         coluna: "Nv.", campo: "nivel" },
+  { chave: "tm",       titulo: "Por TM",            coluna: "TM",  campo: "tm" },
+  { chave: "ovo",      titulo: "Por ovo (Egg Move)" },
+  { chave: "evolucao", titulo: "Ao evoluir" }
+];
+
+function linhaMovimento(m, tabela) {
+  const golpe = { ...(catalogoMovimentos[m.movimento] || {}), ...m };
+  const tipoGolpe = golpe.tipo;
+
+  return `
+    <tr>
+      ${tabela.campo ? `<td>${m[tabela.campo] ?? "-"}</td>` : ""}
+      <td>${golpe.nome || m.movimento}</td>
+      <td>${tipoGolpe
+        ? `<img src="../img_tipo/${tipoGolpe}.png" alt=""> ${NOMES_TIPOS[tipoGolpe] || tipoGolpe}`
+        : "-"}</td>
+      <td>${golpe.categoria || "-"}</td>
+      <td>${golpe.poder ?? "-"}</td>
+      <td>${golpe.precisao ?? "-"}</td>
+      <td>${golpe.pp ?? "-"}</td>
+    </tr>`;
+}
+
 function mostrarMovimentos(forma) {
   const el = document.getElementById("movimentos");
-  const lista = (forma.movimentos || []).map(m => ({
-    ...(catalogoMovimentos[m.movimento] || {}),
-    ...m
-  }));
+  let grupos = forma.movimentos || {};
 
-  if (lista.length === 0) {
+  // formato antigo (lista simples) conta como "por nível"
+  if (Array.isArray(grupos)) grupos = { nivel: grupos };
+
+  // só as tabelas que têm golpes
+  const visiveis = TABELAS_MOVIMENTOS.filter(t => (grupos[t.chave] || []).length > 0);
+
+  if (visiveis.length === 0) {
     el.style.display = "none";
+    el.innerHTML = "";
     return;
   }
 
-  el.style.display = "";
-  el.innerHTML = `
-    <h2>Movimentos</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Nv.</th><th>Movimento</th><th>Tipo</th>
-          <th>Cat.</th><th>Poder</th><th>Prec.</th><th>PP</th>
-        </tr>
-      </thead>
-      <tbody>
-        ${lista.map(m => `
+  // botões das abas
+  const abas = visiveis
+    .map((t, i) => `
+      <button class="aba ${i === 0 ? "ativo" : ""}" data-aba="${t.chave}">
+        ${t.titulo}
+      </button>`)
+    .join("");
+
+  // uma tabela por aba; só a primeira fica visível
+  const tabelas = visiveis
+    .map((t, i) => `
+      <table data-tabela="${t.chave}" ${i === 0 ? "" : "hidden"}>
+        <thead>
           <tr>
-            <td>${m.nivel}</td>
-            <td>${m.nome || m.movimento}</td>
-            <td>
-              <img src="../img_tipo/${m.tipo}.png" alt="">
-              ${NOMES_TIPOS[m.tipo] || m.tipo || "-"}
-            </td>
-            <td>${m.categoria || "-"}</td>
-            <td>${m.poder ?? "-"}</td>
-            <td>${m.precisao ?? "-"}</td>
-            <td>${m.pp ?? "-"}</td>
-          </tr>`).join("")}
-      </tbody>
-    </table>`;
+            ${t.campo ? `<th>${t.coluna}</th>` : ""}
+            <th>Movimento</th><th>Tipo</th><th>Categoria</th>
+            <th>Poder</th><th>Precisão</th><th>PP</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${grupos[t.chave].map(m => linhaMovimento(m, t)).join("")}
+        </tbody>
+      </table>`)
+    .join("");
+
+  el.style.display = "";
+  el.innerHTML = `<h2>Movimentos</h2><div class="abas">${abas}</div>${tabelas}`;
 }
+
+document.getElementById("movimentos").addEventListener("click", (e) => {
+  const botao = e.target.closest("[data-aba]");
+  if (!botao) return;
+
+  const el = document.getElementById("movimentos");
+  el.querySelectorAll("[data-aba]").forEach(b =>
+    b.classList.toggle("ativo", b === botao)
+  );
+  el.querySelectorAll("[data-tabela]").forEach(t => {
+    t.hidden = t.dataset.tabela !== botao.dataset.aba;
+  });
+});
 
 function formatar(texto) {
   return texto

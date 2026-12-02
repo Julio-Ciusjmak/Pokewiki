@@ -3,15 +3,28 @@
   "categoria": "Pokémon Semente",
   "altura": 2.0,
   "peso": 100.0,
-  "habilidades": ["Overgrow", "Clorofila"],
+  "habilidades": [" Overgrow", "Clorofila"],
   "sobre": "Venusaur é a forma final de Bulbassaur, o Pokémon inicial de planta da região de Kanto. Seu nome em inglês vem de \"*Venus flytrap*\" (uma planta carnívora) e \"*Saur*\" (palavra em grego que significa \"Lagarto\" ou \"Réptil\"), enquanto seu nome em Japonês é *Fushigibana* e vem de *Fushigi* (que significa estranho) e *bana* (que significa \"Flor\"). \nSeu shiny possui cores fortes e vibrantes, podendo ser uma referencia a animais venenosos (que geralmente possuem cores vibrantes) ou plantas mais saudáveis (devido ao tom de verde claro em sua pele).\nSua mega evolução aumenta a planta em suas costas, assim aumentando seu poder ofensivo, mas também deixando o próprio corpo mais resistente, aumentando o poder defensivo.\nEm sua Gmax, sua planta cresce ao ponto de cobrir seu rosto e parte do seu corpo, concentrando todo seu poder nela.\nVenusaur femeas possuem uma ponta no topo de sua flor, enquanto os machos não, isso pode indicar que ali é onde ocorre a polinização entre a espécie, e a ausencia desta parte no macho pode ser por conta de brigas (seja para conquistar território ou para se reproduzir).",
   "tipos": ["planta", "venenoso"],
   "diferenca_genero": true,
-  "movimentos": [
+  "movimentos": {
+  "nivel": [
     { "nivel": 1, "movimento": "tackle" },
-  { "nivel": 1, "movimento": "growl" },
-  { "nivel": 7, "movimento": "leech-seed" }
+    { "nivel": 1, "movimento": "growl" },
+    { "nivel": 1, "movimento": "petal-dance" },
+    { "nivel": 7, "movimento": "leech-seed" }
+    
   ],
+  "tm": [
+    { "tm": "TM22", "movimento": "solar-beam" }
+  ],
+  "ovo": [
+    { "movimento": "Nenhum" }
+  ],
+  "evolucao": [
+    { "movimento": "petal-blizzard" }
+  ]
+},
   "descricoes": {
     "red": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
     "yellow": "A flor em suas costas captura luz solar. Então a luz solar é absorvida e usada como energia.",
