@@ -1,0 +1,65 @@
+ { "nome": "Blastoise",
+  "categoria": "Pokémon Semente",
+  "altura": 2.0,
+  "peso": 100.0,
+  "habilidades": ["Overgrow", "Clorofila"],
+  "sobre": "...",
+  "tipos": ["planta", "venenoso"],
+  "diferenca_genero": true,
+  "movimentos": [
+    { "nivel": 1, "nome": "Tackle", "tipo": "normal" } 
+  ],
+    "descricoes":{ 
+    "red": "Um Pokémon brutal com jatos de água pressurizada em seu casco. Eles são usados para investidas em alta velocidade.",
+    "yellow": "Uma vez que mira em seu inimigo, atira água com mais força do que uma mangueira de incêndio.",
+    "gold": "Se faz propositalmente pesado para aguentar o recuo que os jatos de água causam.",
+    "silver": "Os canhões em seu casco atiram jatos de água capazes de perfurar buracos em aço espesso.",
+    "crystal": "Planta firmemente seus pés no chão para antes de atirar jatos de água de seu casco.",
+    "ruby": "Blastoise tem canos de água que se projetam de seu casco. Os canos de água são muito precisos. Eles podem atirar balas de água com precisão suficiente para acertar latas vazias a uma distancia maior que 50 metros.",
+    "sapphire": "Blastoise tem canos de água que se projetam de seu casco. Os canos de água são muito precisos. Eles podem atirar balas de água com precisão suficiente para acertar latas vazias a uma distancia maior que 50 metros.",
+    "firered": "Esmaga seus inimigos sob seu corpo pesado, causando-lhe desmaios. Em último caso, recolhe-se para dentro da concha.",   
+    "leafgreen": "Os jatos de água pressurizada no casco deste brutal Pokémon são usados para investidas de alta velocidade.",  
+    "emerald": "Os jatos de água que saem de sua carapaça são extremamente precisos. Seus projéteis de água conseguem atingir latas de metal com exatidão a uma distância de mais de 50 metros.",  
+    "diamond": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "pearl": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "platinum": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "heartgold": "Se faz propositalmente pesado para aguentar o recuo que os jatos de água causam.",
+    "soulsilver": "Os canhões em seu casco atiram jatos de água capazes de perfurar buracos em aço espesso.",
+    "black": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "white": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "black2": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "white2": "Os jatos de água expelidos pelos canhões de foguete em seu casco podem perfurar aço espesso.",
+    "x": "Esmaga seus inimigos sob seu corpo pesado, causando-lhe desmaios. Em último caso, recolhe-se para dentro da concha.",
+    "y": "Os jatos de água pressurizada no casco deste brutal Pokémon são usados para investidas de alta velocidade.",
+    "or": "Blastoise tem canos de água que se projetam de seu casco. Os canos de água são muito precisos. Eles podem atirar balas de água com precisão suficiente para acertar latas vazias a uma distancia maior que 50 metros.",
+    "as": "Blastoise tem canos de água que se projetam de seu casco. Os canos de água são muito precisos. Eles podem atirar balas de água com precisão suficiente para acertar latas vazias a uma distancia maior que 50 metros.",
+    "letsgo": "Uma vez que mira em seu inimigo, atira água com mais força do que uma mangueira de incêndio.",
+    "sword": "Esmaga seus inimigos sob seu corpo pesado, causando-lhe desmaios. Em último caso, recolhe-se para dentro da concha.",
+    "shield": "Os canhões em seu casco atiram jatos de água capazes de perfurar buracos em aço espesso.",
+    "bd": "Os canhões em seu casco atiram jatos de água capazes de perfurar buracos em aço espesso.",
+    "sp": "Os canhões em seu casco atiram jatos de água capazes de perfurar buracos em aço espesso.",
+    "scarlet": "Cresce propositalmente o peso de seu corpo para aguentar o recuo  dos jatos de água que atira.",
+    "violet": "Possui bicos de jato em sua carapaça. Este Pokémon impressionante usa esses jatos para investir contra os inimigos com toda a força de um foguete.",
+    "legendsza": "Esmaga seus inimigos sob seu corpo pesado, causando-lhe desmaios. Em último caso, recolhe-se para dentro da concha." },
+  "formas":{"normal": { "nome": "Blastoise", "arquivo": "9"
+    
+  },"mega": {
+      "nome": "Mega Blastoise",
+      "arquivo": "9_mega",
+      "tipos": ["agua"],
+      "descricoes": {
+        "letsgo": "O canhão em suas costas é tão potente quanto o de um tanque. Suas pernas e costas robustas permitem que ele suporte o recuo do disparo.",
+        "legendsza": "O canhão em suas costas é tão potente quanto o de um tanque. Suas pernas e costas robustas permitem que ele suporte o recuo do disparo."
+  }
+},"gigamax": {
+      "nome": "Blastoise Gigamax",
+      "arquivo": "9_gmax",
+      "tipos": ["agua"],
+      "descricoes": {
+        "sword": "Não é muito bom com tiros de precisão. Quando ataca, apenas atira de seus 31 canhões denovo e denovo e denovo.",
+        "shield": "Água atirada do canhão principal deste Pokémon possui poder o suficiente para fazer um buraco em uma montanha."
+  }
+}
+}
+}
+ 

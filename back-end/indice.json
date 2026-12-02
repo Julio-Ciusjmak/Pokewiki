@@ -1,0 +1,11 @@
+[
+  { "id": 1, "nome": "Bulbasaur" },
+  { "id": 2, "nome": "Ivysaur" },
+  { "id": 3, "nome": "Venusaur" },
+  { "id": 4, "nome": "Charmander" },
+  { "id": 5, "nome": "Charmeleon" },
+  { "id": 6, "nome": "Charizard" },
+  { "id": 7, "nome": "Squirtle" },
+  { "id": 8, "nome": "Wartortle" },
+  { "id": 9, "nome": "Blastoise" }
+]
