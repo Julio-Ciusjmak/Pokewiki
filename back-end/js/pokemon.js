@@ -30,13 +30,16 @@ function mostrarInfo(forma) {
     .join("");
 
   const sobre = document.getElementById("sobre");
-  sobre.textContent = forma.sobre || "";
+  sobre.innerHTML = formatar(forma.sobre || "");
   sobre.style.display = forma.sobre ? "" : "none";
 }
 
 function mostrarMovimentos(forma) {
   const el = document.getElementById("movimentos");
-  const lista = forma.movimentos || [];
+  const lista = (forma.movimentos || []).map(m => ({
+    ...(catalogoMovimentos[m.movimento] || {}),
+    ...m
+  }));
 
   if (lista.length === 0) {
     el.style.display = "none";
@@ -47,19 +50,49 @@ function mostrarMovimentos(forma) {
   el.innerHTML = `
     <h2>Movimentos</h2>
     <table>
-      <thead><tr><th>Nv.</th><th>Movimento</th><th>Tipo</th></tr></thead>
+      <thead>
+        <tr>
+          <th>Nv.</th><th>Movimento</th><th>Tipo</th>
+          <th>Cat.</th><th>Poder</th><th>Prec.</th><th>PP</th>
+        </tr>
+      </thead>
       <tbody>
         ${lista.map(m => `
           <tr>
             <td>${m.nivel}</td>
-            <td>${m.nome}</td>
+            <td>${m.nome || m.movimento}</td>
             <td>
               <img src="../img_tipo/${m.tipo}.png" alt="">
-              ${NOMES_TIPOS[m.tipo] || m.tipo}
+              ${NOMES_TIPOS[m.tipo] || m.tipo || "-"}
             </td>
+            <td>${m.categoria || "-"}</td>
+            <td>${m.poder ?? "-"}</td>
+            <td>${m.precisao ?? "-"}</td>
+            <td>${m.pp ?? "-"}</td>
           </tr>`).join("")}
       </tbody>
     </table>`;
+}
+
+function formatar(texto) {
+  return texto
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/\n/g, "<br>");
+}
+
+let catalogoMovimentos = {};
+
+async function carregarMovimentos() {
+  try {
+    const resposta = await fetch("../../back-end/movimentos.json");
+    catalogoMovimentos = await resposta.json();
+  } catch (erro) {
+    console.error("Erro ao carregar movimentos:", erro);
+  }
 }
 
 // ===== COLE AQUI os seus NOMES_TIPOS e JOGOS =====
@@ -173,7 +206,7 @@ function selecionarJogo(chave) {
   jogoAtual = chave;
   iconeJogo.src = JOGOS[chave].icone;
   iconeJogo.alt = JOGOS[chave].nome;
-  descricaoEl.textContent = descricoes[chave];
+  descricaoEl.innerHTML = formatar(descricoes[chave]);
   montarLista();
   listaJogos.hidden = true;
 }
@@ -295,6 +328,8 @@ if (!resposta.ok) {
   return;
 }
 
+
+
 pokemon = await resposta.json();
     // Pokémon sem "formas" vira uma forma única
     formas = montarFormas(pokemon);
@@ -308,7 +343,9 @@ pokemon = await resposta.json();
     document.getElementById("seletor-forma").style.display =
       chaves.length > 1 ? "" : "none";
 
-    aplicarForma(chaves[0]);
+await carregarMovimentos();
+aplicarForma(chaves[0]);
+
   } catch (erro) {
     console.error("Erro:", erro);
   }

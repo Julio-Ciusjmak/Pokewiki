@@ -4,11 +4,13 @@
   "altura": 2.0,
   "peso": 100.0,
   "habilidades": ["Overgrow", "Clorofila"],
-  "sobre": "...",
+  "sobre": "Venusaur é a forma final de Bulbassaur, o Pokémon inicial de planta da região de Kanto. Seu nome em inglês vem de \"Venus\" flytrap (uma planta carnívora) e Saur (palavra em grego que significa Lagarto ou Réptil), enquanto seu nome em Japonês é ",
   "tipos": ["planta", "venenoso"],
   "diferenca_genero": true,
   "movimentos": [
-    { "nivel": 1, "nome": "Tackle", "tipo": "normal" }
+    { "nivel": 1, "movimento": "tackle" },
+  { "nivel": 1, "movimento": "growl" },
+  { "nivel": 7, "movimento": "leech-seed" }
   ],
   "descricoes": {
     "red": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",

@@ -1,0 +1,14 @@
+{
+  "tackle": {
+    "nome": "Tackle", "tipo": "normal", "categoria": "Físico",
+    "poder": 40, "precisao": 100, "pp": 35
+  },
+  "growl": {
+    "nome": "Growl", "tipo": "normal", "categoria": "Status",
+    "poder": null, "precisao": 100, "pp": 40
+  },
+  "leech-seed": {
+    "nome": "Leech Seed", "tipo": "planta", "categoria": "Status",
+    "poder": null, "precisao": 90, "pp": 10
+  }
+}

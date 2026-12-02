@@ -1,3 +1,10 @@
+body {
+  margin: 0;
+  min-height: 100vh;      /* mínimo, e não altura fixa */
+  display: flex;
+  flex-direction: column;
+}
+
 main img{
      display: block;
 }
@@ -17,6 +24,7 @@ main .pokemon {
 
 main {
   position: relative;
+  flex: 1
 }
 
 .pokemon-box {
@@ -257,4 +265,20 @@ text-align: justify;
   width: 24px;
   height: 24px;
   vertical-align: middle;
+}
+#sobre {
+  max-width: 600px;
+  margin: 20px auto 0;
+  padding: 15px;
+  box-sizing: border-box;
+  font-size: 22px;
+  text-align: justify;
+  hyphens: auto;
+  border: 2px solid #000;
+  border-radius: 10px;
+  background-color: #fdcf02;
+}
+
+footer {
+  position: static;       /* sem fixed ou absolute */
 }
