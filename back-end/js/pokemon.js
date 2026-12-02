@@ -13,6 +13,54 @@ document.getElementById("btn-proximo").addEventListener("click", () => {
   window.location.href = `pokemon.html?id=${idProximo}`;
 });
 
+const CAMPOS = [
+  { chave: "categoria",   rotulo: "Categoria" },
+  { chave: "altura",      rotulo: "Altura",      formato: v => `${v} m` },
+  { chave: "peso",        rotulo: "Peso",        formato: v => `${v} kg` },
+  { chave: "habilidades", rotulo: "Habilidades", formato: v => v.join(", ") }
+];
+
+function mostrarInfo(forma) {
+  document.getElementById("dados").innerHTML = CAMPOS
+    .filter(c => forma[c.chave] !== undefined)
+    .map(c => {
+      const valor = c.formato ? c.formato(forma[c.chave]) : forma[c.chave];
+      return `<div class="dado"><span class="rotulo">${c.rotulo}</span><span>${valor}</span></div>`;
+    })
+    .join("");
+
+  const sobre = document.getElementById("sobre");
+  sobre.textContent = forma.sobre || "";
+  sobre.style.display = forma.sobre ? "" : "none";
+}
+
+function mostrarMovimentos(forma) {
+  const el = document.getElementById("movimentos");
+  const lista = forma.movimentos || [];
+
+  if (lista.length === 0) {
+    el.style.display = "none";
+    return;
+  }
+
+  el.style.display = "";
+  el.innerHTML = `
+    <h2>Movimentos</h2>
+    <table>
+      <thead><tr><th>Nv.</th><th>Movimento</th><th>Tipo</th></tr></thead>
+      <tbody>
+        ${lista.map(m => `
+          <tr>
+            <td>${m.nivel}</td>
+            <td>${m.nome}</td>
+            <td>
+              <img src="../img_tipo/${m.tipo}.png" alt="">
+              ${NOMES_TIPOS[m.tipo] || m.tipo}
+            </td>
+          </tr>`).join("")}
+      </tbody>
+    </table>`;
+}
 
 // ===== COLE AQUI os seus NOMES_TIPOS e JOGOS =====
 const JOGOS = {
@@ -152,6 +200,8 @@ function aplicarForma(chave) {
 
   nomeEl.textContent = `#${String(id).padStart(3, "0")} ${forma.nome || pokemon.nome}`;
   mostrarTipos(forma);
+  mostrarInfo(forma);
+mostrarMovimentos(forma);
 
   // botões de gênero só aparecem se esta forma tiver diferença
   const temGenero = !!forma.diferenca_genero;
@@ -211,20 +261,43 @@ img.addEventListener("error", () => {
   }
 });
 
+function montarFormas(p) {
+  const { formas, variantes, ...base } = p;
+  const resultado = {};
+
+  if (formas) {
+    Object.entries(formas).forEach(([chave, forma]) => {
+      resultado[chave] = { ...base, ...forma };
+    });
+  }
+
+  if (variantes) {
+    Object.entries(variantes.lista).forEach(([chave, rotulo]) => {
+      resultado[chave] = {
+        ...base,
+        nome: variantes.nome.replace("{v}", rotulo),
+        arquivo: variantes.arquivo.replace("{v}", chave)
+      };
+    });
+  }
+
+  if (!formas && !variantes) resultado.normal = base;
+
+  return resultado;
+}
 // ---------- carregamento ----------
 async function carregarPokemon() {
   try {
-    const resposta = await fetch("../../back-end/js/pokemons.json");
-    const lista = await resposta.json();
-    pokemon = lista[id];
+   const resposta = await fetch(`../../back-end/dados/${id}.json`);
 
-    if (!pokemon) {
-      nomeEl.textContent = "Pokémon não encontrado";
-      return;
-    }
+if (!resposta.ok) {
+  nomeEl.textContent = "Pokémon não encontrado";
+  return;
+}
 
+pokemon = await resposta.json();
     // Pokémon sem "formas" vira uma forma única
-    formas = pokemon.formas || { normal: pokemon };
+    formas = montarFormas(pokemon);
     const chaves = Object.keys(formas);
 
     selectForma.innerHTML = chaves

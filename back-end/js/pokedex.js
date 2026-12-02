@@ -7,13 +7,9 @@ let mostrados = 0;
 
 async function iniciar() {
   try {
-    const resposta = await fetch("../../back-end/js/pokemons.json");
-    const dados = await resposta.json();
-
-    // transforma { "1": {...}, "2": {...} } em lista ordenada por id
-    pokemons = Object.entries(dados)
-      .map(([id, p]) => ({ id: Number(id), nome: p.nome }))
-      .sort((a, b) => a.id - b.id);
+    const resposta = await fetch("../../back-end/indice.json");
+  pokemons = await resposta.json();
+  pokemons.sort((a, b) => a.id - b.id);
 
     mostrarMais();
   } catch (erro) {

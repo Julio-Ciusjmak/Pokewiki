@@ -1,0 +1,36 @@
+{ "nome": "Charizard", 
+  "formas":{
+    "normal":{"nome": "Charizard",
+    "tipos": ["fogo", "voador"], "descricoes":{ "red": "..." }
+  },"mega_x": {
+      "nome": "Mega Charizard X",
+      "arquivo": "6_mega_x",
+      "tipos": ["fogo", "dragao"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  
+      }
+    },"mega_y": {
+      "nome": "Mega Charizard Y",
+      "arquivo": "6_mega_y",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."
+  }
+},"gigamax": {
+      "nome": "Charizard Gigantamax",
+      "arquivo": "6_gmax",
+      "tipos": ["fogo", "voador"],
+      "descricoes": {
+        "sword": "Esta figura colossal de Charizard,com asas flamejantes, foi criada pela energia Gigantamax.",
+        "shield": "A chama dentro de seu corpo queima a mais de 2.000 graus Celsius. Quando Charizard ruge, essa temperatura sobe ainda mais."
+  }
+}
+}
+  }
