@@ -5,7 +5,7 @@
   "habilidades": ["Overgrow", "Clorofila"],
   "sobre": "...",
   "tipos": ["planta", "venenoso"],
-  "diferenca_genero": true,
+  "diferenca_genero": false,
   "movimentos": [
     { "nivel": 1, "nome": "Tackle", "tipo": "normal" } 
   ],

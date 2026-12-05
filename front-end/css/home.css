@@ -44,3 +44,24 @@ main{
   gap: 20px;
   padding: 20px;
 }
+
+main h1{
+  display: flex;
+  justify-content: center;
+  font-size: 70px;
+}
+
+main h2{
+  background-color: #ff0000;
+  border: 2px, solid, black;
+  display: flex;
+justify-content: center;
+color: white;
+-webkit-text-stroke: 2px black;
+}
+
+main a{
+display: flex;
+justify-content: center;
+padding-bottom: 5px;
+};

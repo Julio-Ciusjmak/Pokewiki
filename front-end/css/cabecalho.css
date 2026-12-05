@@ -15,7 +15,8 @@ header{
     font-family: Arial, Helvetica, sans-serif;
     display: flex;
     align-items: center;    
-    border-radius: 1%;        
+    border-radius: 1%;      
+    -webkit-text-stroke: 1px black;  
     
 }
 
