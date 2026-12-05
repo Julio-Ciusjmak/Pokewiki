@@ -1,4 +1,4 @@
-const POR_PAGINA = 25;
+const POR_PAGINA = 27;
 
 const lista = document.getElementById("lista");
 const btnMais = document.getElementById("btn-mais");
