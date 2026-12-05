@@ -1,10 +1,11 @@
-const TOTAL_POKEMON = 1025; // ajuste para o seu último id
-
+//Número máximo de Pokémon
+const TOTAL_POKEMON = 1025; 
+//Definindo o que é um id, começando por 1
 const id = parseInt(new URLSearchParams(location.search).get("id")) || 1;
-
+//Adicionando +1 ou -1 a id para navegar entre Pokémon
 const idAnterior = id === 1 ? TOTAL_POKEMON : id - 1;
 const idProximo  = id === TOTAL_POKEMON ? 1 : id + 1;
-
+//Comando para voltar ou avançar ao clicar nos botões
 document.getElementById("btn-anterior").addEventListener("click", () => {
   window.location.href = `pokemon.html?id=${idAnterior}`;
 });
@@ -12,14 +13,14 @@ document.getElementById("btn-anterior").addEventListener("click", () => {
 document.getElementById("btn-proximo").addEventListener("click", () => {
   window.location.href = `pokemon.html?id=${idProximo}`;
 });
-
+//Definindo campos que aparecem em uma tabela juntos, sendo informções dos Pokémon
 const CAMPOS = [
   { chave: "categoria",   rotulo: "Categoria" },
   { chave: "altura",      rotulo: "Altura",      formato: v => `${v} m` },
   { chave: "peso",        rotulo: "Peso",        formato: v => `${v} kg` },
   { chave: "habilidades", rotulo: "Habilidades", formato: v => v.join(", ") }
 ];
-
+//Comando para mudar a forma mostrada do Pokémon
 function mostrarInfo(forma) {
   document.getElementById("dados").innerHTML = CAMPOS
     .filter(c => forma[c.chave] !== undefined)
@@ -33,14 +34,14 @@ function mostrarInfo(forma) {
   sobre.innerHTML = formatar(forma.sobre || "");
   sobre.style.display = forma.sobre ? "" : "none";
 }
-
+//Tabela de categorias de movimentos de Pokémon
 const TABELAS_MOVIMENTOS = [
   { chave: "nivel",    titulo: "Por nível",         coluna: "Nv.", campo: "nivel" },
   { chave: "tm",       titulo: "Por TM",            coluna: "TM",  campo: "tm" },
   { chave: "ovo",      titulo: "Por ovo (Egg Move)" },
   { chave: "evolucao", titulo: "Ao evoluir" }
 ];
-
+//Cria tabela de movimentos dos Pokémon
 function linhaMovimento(m, tabela) {
   const golpe = { ...(catalogoMovimentos[m.movimento] || {}), ...m };
   const tipoGolpe = golpe.tipo;
@@ -116,7 +117,7 @@ document.getElementById("movimentos").addEventListener("click", (e) => {
     t.hidden = t.dataset.tabela !== botao.dataset.aba;
   });
 });
-
+//Função para adicionar itálico, áspas e bold no texto
 function formatar(texto) {
   return texto
     .replace(/&/g, "&amp;")
@@ -138,7 +139,7 @@ async function carregarMovimentos() {
   }
 }
 
-// ===== COLE AQUI os seus NOMES_TIPOS e JOGOS =====
+//Lista de jogos Pokémon
 const JOGOS = {
   red:  { nome: "Pokémon Red/Blue",  icone: "../img_jogos/redblue.png" },
   yellow:  { nome: "Pokémon Yellow",  icone: "../img_jogos/yellow.png" },
@@ -178,7 +179,7 @@ const JOGOS = {
   legendsza: { nome: "Pokémon Legends: Z-A", icone: "../img_jogos/legendsza.png" }
 };
 
-//lista de tipos
+//Lista de tipos
 const NOMES_TIPOS = {
   normal: "Normal",
   fogo: "Fogo",
@@ -199,7 +200,7 @@ const NOMES_TIPOS = {
   aco: "Aço",
   fada: "Fada"
 };
-
+//Elementos da página Pokémon
 const img = document.getElementById("img-pokemon");
 const btnShiny = document.getElementById("btn-shiny");
 const btnMacho = document.getElementById("btn-macho");
@@ -211,7 +212,7 @@ const btnJogo = document.getElementById("btn-jogo");
 const iconeJogo = document.getElementById("icone-jogo");
 const listaJogos = document.getElementById("lista-jogos");
 const selectForma = document.getElementById("select-forma");
-
+//Volta tudo para nulo para reescrever
 let pokemon = null;
 let formas = {};
 let formaAtual = null;
@@ -228,7 +229,7 @@ function atualizarImagem() {
   if (shiny) arquivo += "_shiny";
 
   img.src = `../img_pkm/${arquivo}.png`;
-
+  //Botões de macho, fêmea e shiny
   btnMacho.classList.toggle("ativo", genero === "macho");
   btnFemea.classList.toggle("ativo", genero === "femea");
   btnShiny.classList.toggle("ativo", shiny);
