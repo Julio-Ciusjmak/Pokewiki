@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pokewiki</title>
+         <link rel="stylesheet" href="../css/cabecalho.css">
+         <link rel="stylesheet" href="../css/pokemon.css">
+          <link rel="icon" type="image/png" href="../img/logo.png">
+    </head>
+    <body>
+       <header>
+        <img src="../img/logo.png" alt="Logo Pokewiki">
+        <div ><a href="home.html">Pokewiki</a></div>
+       </header> 
+
+      <main>
+  <div class="conteudo">
+
+    <div class="coluna-texto">
+      <div class="seletor-jogo">
+        <button id="btn-jogo" class="btn-jogo">
+          <img id="icone-jogo" src="" alt="">
+        </button>
+        <div id="lista-jogos" class="lista-jogos" hidden></div>
+      </div>
+      <p id="descricao" class="descricao"></p>
+    </div>
+
+    <div class="coluna-centro">
+      <div class="titulo-nav">
+        <button id="btn-anterior" aria-label="Pokémon anterior">&#9664;</button>
+        <h1 id="titulo">#003 Venusaur</h1>
+        <button id="btn-proximo" aria-label="Próximo Pokémon">&#9654;</button>
+      </div>
+
+      <div class="seletor-forma" id="seletor-forma">
+        <select id="select-forma"></select>
+      </div>
+
+      <div id="tipos" class="lista-tipos"></div>
+
+      <div class="pokemon-box">
+        <div class="imagem-pokemon">
+          <img id="img-pokemon" class="pokemon" alt="">
+        </div>
+
+        <div class="controles">
+          <div class="generos">
+            <!-- seus dois botões, macho e fêmea -->
+              <button id="btn-macho" class="btn-genero ativo">
+        <img src="../img/macho.png" alt="Macho">   <!-- mantenha o src que você já usa -->
+      </button>
+      <button id="btn-femea" class="btn-genero">
+        <img src="../img/femea.png" alt="Fêmea">   <!-- mantenha o src que você já usa -->
+      </button>
+          </div>
+          <button id="btn-shiny" class="shiny-btn">
+            <img src="../img/shiny_icon.png" alt="Alternar shiny">
+          </button>
+        </div>
+      </div>
+      
+    </div>
+
+    <div class="coluna-info">
+      <div id="dados" class="dados"></div>
+      
+    </div>
+<p id="sobre"></p>
+<div id="movimentos" class="movimentos"></div>
+  </div>
+</main>
+
+       <footer>
+        <p>Este site não possui fins lucrativos, todos os direitos reservados a Nintendo, Monsters Inc, The Pokémon Company e GameFreak</p>
+       </footer>
+       <script src="../../back-end/js/pokemon.js"></script>
+    </body>
+</html>
+
+   

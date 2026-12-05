@@ -1,0 +1,82 @@
+ {
+  "nome": "Venusaur",
+  "categoria": "Pokémon Semente",
+  "altura": 2.0,
+  "peso": 100.0,
+  "habilidades": [" Overgrow", "Clorofila"],
+  "sobre": "Venusaur é a forma final de Bulbassaur, o Pokémon inicial de planta da região de Kanto. Seu nome em inglês vem de \"*Venus flytrap*\" (uma planta carnívora) e \"*Saur*\" (palavra em grego que significa \"Lagarto\" ou \"Réptil\"), enquanto seu nome em Japonês é *Fushigibana* e vem de *Fushigi* (que significa estranho) e *bana* (que significa \"Flor\"). \nSeu shiny possui cores fortes e vibrantes, podendo ser uma referencia a animais venenosos (que geralmente possuem cores vibrantes) ou plantas mais saudáveis (devido ao tom de verde claro em sua pele).\nSua mega evolução aumenta a planta em suas costas, assim aumentando seu poder ofensivo, mas também deixando o próprio corpo mais resistente, aumentando o poder defensivo.\nEm sua Gmax, sua planta cresce ao ponto de cobrir seu rosto e parte do seu corpo, concentrando todo seu poder nela.\nVenusaur femeas possuem uma ponta no topo de sua flor, enquanto os machos não, isso pode indicar que ali é onde ocorre a polinização entre a espécie, e a ausencia desta parte no macho pode ser por conta de brigas (seja para conquistar território ou para se reproduzir).",
+  "tipos": ["planta", "venenoso"],
+  "diferenca_genero": true,
+  "movimentos": {
+  "nivel": [
+    { "nivel": 1, "movimento": "tackle" },
+    { "nivel": 1, "movimento": "growl" },
+    { "nivel": 1, "movimento": "petal-dance" },
+    { "nivel": 7, "movimento": "leech-seed" }
+    
+  ],
+  "tm": [
+    { "tm": "TM22", "movimento": "solar-beam" }
+  ],
+  "ovo": [
+    { "movimento": "Nenhum" }
+  ],
+  "evolucao": [
+    { "movimento": "petal-blizzard" }
+  ]
+},
+  "descricoes": {
+    "red": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "yellow": "A flor em suas costas captura luz solar. Então a luz solar é absorvida e usada como energia.",
+    "gold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "silver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão.",
+    "crystal": "Enquanto se aquece e absorve a luz solar, as pétalas de suas flores liberam uma fragância suave.",
+    "ruby": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "sapphire": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "firered": "Um aroma encantador emana de sua flor. A fragrância acalma aqueles que estão em batalha.",   
+    "leafgreen": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",  
+    "emerald": "Dizem que a flor de Venusaur possui cores vividas se conseguir se conseguir grandes quantidades de luz solar. O aroma da flor acalma as emoções das pessoas.",  
+    "diamond": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "pearl": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "platinum": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon..",
+    "heartgold": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "soulsilver": "É capaz de converter luz solar em energia. Como resultado, é mais poderoso no verão",
+    "black": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "white": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "black2": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "white2": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "x": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "y": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "or": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "as": "Tem uma grande flor nas costas de Venusaur. Dizem que a flor assume cores vibrantes se pegar muitos nutrientes e energia solar. O aroma da flor acalma os sentimentos das pessoas.",
+    "letsgo": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "sword": "A planta floresce quando está absorvendo energia solar. Se mantém em movimento procurando luz solar.",
+    "shield": "Um aroma encantador emana de sua flor. A fragrância acalma aqueles que estão em batalha.",
+    "bd": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "sp": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon.",
+    "scarlet": "Enquanto se banha no Sol, pode converter a luz em energia. Como resultado, é mais poderoso no verão",
+    "violet": "Ao abrir suas grandes pétalas de sua flor e captar os raios do sol, ela enche seu corpo de energia.",
+    "legendsza": "Depois de um dia chuvoso, a planta em suas costas possui um cheiro forte. A essência atrai outros Pokémon."
+  },
+  "formas": {
+    "normal": { "nome": "Venusaur", "arquivo": "3" },
+    "mega": {
+      "nome": "Mega Venusaur",
+      "arquivo": "3_mega",
+      "altura": 2.4,
+      "peso": 155.5,
+      "diferenca_genero": false,
+      "descricoes": { 
+        "letsgo": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes.",
+        "legendsza": "Para suportar sua flor, que cresceu devido a Mega Evolução, suas pernas e costas se tornaram mais fortes."}
+    },
+    "gigamax": {
+      "nome": "Venusaur Gigamax",
+      "arquivo": "3_gmax",
+      "diferenca_genero": false,
+      "descricoes": { 
+        "sword": "Em batalha, este Pokémon balança duas grossas vinhas. Se essas vinhas atingissem um prédio de 10 andares, poderia fácilmente derrubá-lo.",
+        "shield": "Grandes quantidades de pólen explodem com a força de uma erupção de vulcão. Respirar muito deste pólen pode causar desmaio." }
+    }
+  }
+}

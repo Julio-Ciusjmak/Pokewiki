@@ -1,0 +1,345 @@
+body {
+  margin: 0;
+  min-height: 100vh;      /* mínimo, e não altura fixa */
+  display: flex;
+  flex-direction: column;
+}
+
+main img{
+     display: block;
+}
+
+
+.imagem-pokemon {
+  width: 100%;
+  height: 100%;
+}
+
+main .pokemon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;    /* encaixa sem distorcer */
+  display: block;
+}
+
+main {
+  position: relative;
+  flex: 1
+}
+
+.pokemon-box {
+  position: relative;
+  width: 400px;
+  height: 400px;        
+  margin: 0 auto;
+  margin: 0
+}
+
+main .shiny {
+  width: 100px; 
+   position: absolute;
+  top: 0;
+  right: 0;
+  width: 60px;
+   border: 3px solid black;
+   border-radius: 15px;
+  
+}
+
+.shiny-btn {
+  position: static;   /* importante: tira o absolute antigo */
+  width: 50px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  border: 3px, solid, black;
+  border-radius: 15px;
+}
+
+.shiny-btn img {
+  width: 100%;
+  display: block;
+}
+
+main h1{
+    font-size: 30px;
+    text-align: center;
+}
+
+main p{
+    font-size: 30px;
+}
+.controles {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.generos {
+  display: flex;
+  gap: 6px;
+  margin: 0;      /* apague width, margin auto e justify-content antigos */
+}
+
+.btn-genero {
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;      /* corta a imagem nos cantos arredondados */
+  cursor: pointer;
+}
+
+.btn-genero img {
+  display: block;
+  width: 60px;           /* antes era 100px */
+  height: 60px;
+  border-radius: 8px;
+}
+
+.btn-genero.ativo {
+  border-color: #000;
+}
+.shiny-btn.ativo {
+  filter: drop-shadow(0 0 6px gold);
+}
+
+.lista-tipos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.tipo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tipo img {
+  width: 40px;
+  height: 40px;
+}
+
+.tipo span {
+  font-size: 24px;
+}
+
+.seletor-jogo {
+  position: static;          /* tira o absolute do canto */
+  display: flex;
+  align-items: flex-start;   /* botão no topo, lista ao lado */
+  gap: 6px;
+  margin: 10px;
+}
+
+.btn-jogo,
+.opcao-jogo {
+  background: white;
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.btn-jogo img,
+.opcao-jogo img {
+  width: 50px;
+  height: 50px;
+  display: block;
+  object-fit: contain;
+}
+
+.lista-jogos {
+   position: static;          /* agora ocupa espaço e empurra a descrição */
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  gap: 6px;
+  padding: 6px;
+  background: white;
+  border: 2px solid #000;
+  border-radius: 10px;
+  z-index: 10;
+}
+
+.lista-jogos[hidden] {
+  display: none;
+}
+
+.descricao{
+  
+background-color: rgb(221, 220, 220);
+left: 0%;
+border: 2px solid #000;
+border-radius: 10px;
+text-align: justify;
+  hyphens: auto;
+  max-width: 600px;
+  margin: 0 50 0 20px;
+  padding: 10px 20px;
+}
+
+.seletor-forma {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.seletor-forma select {
+  font-size: 20px;
+  padding: 6px 12px;
+  border: 2px solid #000;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+
+.conteudo {
+   display: grid;
+  grid-template-columns: 1fr 400px 1fr;   /* esquerda | centro | espaço vazio */
+  align-items: start;
+  gap: 20px;
+  padding: 10px;
+}
+
+.coluna-texto {
+ min-width: 0;                 /* ocupa o espaço que sobrar */
+}
+
+.coluna-centro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titulo-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.titulo-nav button {
+  background: none;
+  border: 2px solid black;
+  border-radius: 8px;
+  font-size: 20px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.titulo-nav button:hover {
+  background: #ddd;
+}
+.dado {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #ccc;
+  font-size: 22px;
+}
+
+.dado .rotulo {
+  font-weight: bold;
+}
+
+.movimentos table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 20px;
+}
+
+.movimentos th,
+.movimentos td {
+  border: 1px solid #000;
+  padding: 4px 8px;
+  text-align: left;
+}
+
+.movimentos td img {
+  width: 24px;
+  height: 24px;
+  vertical-align: middle;
+}
+#sobre {
+  grid-column: 1 / -1;      /* ocupa as 3 colunas da grade */
+  width: 100%;
+  max-width: 1000px;        /* limite para o texto não ficar largo demais */
+  margin: 10px auto 0;      /* centraliza a caixa */
+  padding: 20px;
+  box-sizing: border-box;
+  font-size: 22px;
+  line-height: 1.5;
+  text-align: justify;
+  hyphens: auto;
+  border: 2px solid #000;
+  border-radius: 10px;
+  background-color: #ffdd03;
+}
+
+footer {
+  position: static;       /* sem fixed ou absolute */
+}
+
+.coluna-info {
+  align-self: center;     /* centraliza na vertical, ao lado do Pokémon */
+  justify-self: center;   /* centraliza na horizontal dentro da coluna */
+  width: 100%;
+  max-width: 320px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.dados {
+  padding: 10px 15px;
+  border: 2px solid #000;
+  border-radius: 10px;
+}
+
+.movimentos {
+  grid-column: 1 / -1;    /* ocupa as 3 colunas da grade */
+  width: 100%;
+  max-width: 1000px;
+  margin: 10px auto 0;
+  overflow-x: auto;       /* a tabela rola de lado em telas estreitas */
+}
+
+.movimentos h2 {
+  text-align: center;
+}
+
+.movimentos h3 {
+  margin: 25px 0 8px;
+}
+
+.movimentos table {
+  margin-bottom: 10px;
+}
+.abas {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.aba {
+  padding: 6px 14px;
+  font-size: 18px;
+  background: white;
+  border: 2px solid #000;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.aba.ativo {
+  background: red;
+  color: white;
+}
+
+.movimentos [hidden] {
+  display: none;
+}
