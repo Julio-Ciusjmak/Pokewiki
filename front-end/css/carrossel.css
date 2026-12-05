@@ -1,0 +1,22 @@
+.barra-temas {
+  display: flex;
+  justify-content: space-around; /* espalha os itens pela largura toda */
+  align-items: center;
+  background: white;
+  border-top: 4px solid black;
+  border-bottom: 4px solid black;
+}
+
+.aba {
+  flex: 1;                 /* cada aba ocupa o mesmo espaço */
+  text-align: center;
+  padding: 12px 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.aba:hover  { background: #ffd6d6; }
+.aba.ativa  { background: red; color: white; }

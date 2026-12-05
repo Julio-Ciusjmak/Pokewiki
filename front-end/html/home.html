@@ -5,6 +5,7 @@
         <title>Pokewiki</title>
          <link rel="stylesheet" href="../css/cabecalho.css">
          <link rel="stylesheet" href="../css/home.css">
+         <link rel="stylesheet" href="../css/carrossel.css">
          <link rel="icon" type="image/png" href="../img/logo.png">
     </head>
     <body>
@@ -12,17 +13,32 @@
         <img src="../img/logo.png" alt="Logo Pokewiki">
         <div ><a href="home.html">Pokewiki</a></div>
        </header> 
-
+            <nav class="barra-temas">
+            <a class="aba ativa" data-tema="jogos">Jogos Principais</a>
+            <a  class="aba" data-tema="anime">Anime</a>
+            <a  class="aba" data-tema="tcg">TCG</a>
+            <a  class="aba" data-tema="creditos">Créditos</a>
+</nav>
        <main>
+        <section id="jogos" class="secao-tema">
+            
         <p>Este é um site (feito por fã) de Pokémon destinado a catalogar o máximo de informações possiveis, incluindo jogos, anime, TCG e também teorias feitas pela própria comunidade.</p>
         <p>Abaixo você pode escolher um cartão com o tema que te interessa e ler sobre o tema.</p>
       <div class="lista-cards">
         <a href="pokedex.html" class="card"> <img src="../img/pokedex.png" alt="Pokédex">Pokédex</a>
         <a href="tipos.html" class="card"><img>Tipos</a>  
     </div>
+
+    </section>
+
+    <section id="anime" class="secao-tema" hidden>...</section>
+    <section id="tcg" class="secao-tema" hidden>...</section>
+    <section id="creditos" class="secao-tema" hidden>...</section>
+
        </main>
        <footer>
         <p>Este site não possui fins lucrativos, todos os direitos reservados a Nintendo, Monsters Inc, The Pokémon Company e GameFreak</p>
        </footer>
+       <script src="../../back-end/js/carrossel.js"></script>
     </body>
 </html>
